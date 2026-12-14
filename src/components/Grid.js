@@ -26,11 +26,14 @@ export default function Grid({
 
   return (
     <div
-      className="flex-1 panel p-3 sm:p-4 relative min-h-0 flex flex-col"
+      className="flex-1 panel p-3 sm:p-4 relative min-h-[340px] sm:min-h-0 flex flex-col overflow-hidden"
       onPointerUp={onPointerUp}
       onPointerLeave={onPointerUp}
     >
-      <div className="flex-1 flex items-center justify-center min-h-0">
+      <div
+        className="flex-1 w-full flex items-center justify-center min-h-[300px] sm:min-h-0 min-w-0 overflow-hidden"
+        style={{ containerType: 'size' }}
+      >
         <div
           role="grid"
           aria-label={`Yol bulma ızgarası ${rows}x${cols}`}
@@ -39,12 +42,12 @@ export default function Grid({
           className="rounded-xl p-1 bg-cream-200/40 shadow-inner"
           style={{
             display: 'grid',
-            gridTemplateColumns: `repeat(${cols}, 1fr)`,
+            gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`,
+            gridTemplateRows: `repeat(${rows}, minmax(0, 1fr))`,
             gap: '2px',
-            width: 'min(100%, calc(98vh - 160px))',
-            height: 'min(100%, calc(98vh - 160px))',
-            maxWidth: '100%',
-            maxHeight: '100%',
+            width: 'min(100cqw, 100cqh)',
+            height: 'min(100cqw, 100cqh)',
+            aspectRatio: '1 / 1',
           }}
         >
           {grid.map((row) =>

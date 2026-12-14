@@ -175,7 +175,7 @@ export default function AlgorithmSimulator() {
         )}
       </AnimatePresence>
 
-      <div className="flex-1 p-3 sm:p-4 flex flex-col sm:flex-row gap-3 min-h-0 overflow-hidden">
+      <div className="flex-1 p-3 sm:p-4 flex flex-col sm:flex-row gap-3 min-h-0 overflow-visible sm:overflow-hidden">
         <ControlPanel
           algorithm={algorithm}
           setAlgorithm={setAlgorithm}

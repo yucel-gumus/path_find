@@ -24,7 +24,7 @@
 
 @layer components {
   .app-shell {
-    @apply w-[min(98vw,1400px)] h-[min(98vh,920px)] mx-auto flex flex-col overflow-hidden;
+    @apply w-[min(98vw,1400px)] min-h-[92vh] sm:h-[min(98vh,920px)] mx-auto flex flex-col overflow-visible sm:overflow-hidden;
     @apply bg-cream-50/90 backdrop-blur-sm rounded-3xl shadow-lift border border-cream-200/80;
   }
 
@@ -87,7 +87,7 @@
   }
 
   .cell-base {
-    @apply aspect-square cursor-pointer select-none touch-none rounded-[3px];
+    @apply w-full h-full min-w-0 min-h-0 cursor-pointer select-none touch-none rounded-[3px];
     @apply transition-[transform,box-shadow,background-color] duration-150;
   }
 }
