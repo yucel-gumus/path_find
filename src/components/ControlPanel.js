@@ -35,7 +35,7 @@ export default function ControlPanel({
   const meta = ALGORITHMS.find((a) => a.id === algorithm);
 
   return (
-    <aside className="w-[min(100%,280px)] shrink-0 flex flex-col gap-3 overflow-y-auto custom-scrollbar pr-0.5">
+    <aside className="w-full sm:w-[280px] shrink-0 flex flex-col gap-3 overflow-y-auto custom-scrollbar pr-0.5">
       {/* Settings card — 30% coral wash */}
       <section className="panel-coral p-4 space-y-4">
         <div className="flex items-center gap-2 mb-1">

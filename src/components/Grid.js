@@ -26,12 +26,12 @@ export default function Grid({
 
   return (
     <div
-      className="flex-1 panel p-3 sm:p-4 relative min-h-[340px] sm:min-h-0 flex flex-col overflow-hidden"
+      className="panel p-3 sm:p-4 relative flex flex-col overflow-hidden sm:flex-1 sm:min-h-0"
       onPointerUp={onPointerUp}
       onPointerLeave={onPointerUp}
     >
       <div
-        className="flex-1 w-full flex items-center justify-center min-h-[300px] sm:min-h-0 min-w-0 overflow-hidden"
+        className="w-full h-[min(86vw,380px)] sm:h-auto sm:flex-1 flex items-center justify-center sm:min-h-0 min-w-0 overflow-hidden"
         style={{ containerType: 'size' }}
       >
         <div
